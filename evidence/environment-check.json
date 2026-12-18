@@ -1,0 +1,28 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "repo_root": "/workspace/scratch/ed63eb83cf1d/resurge-mcp",
+  "checks": [
+    {
+      "path": "README.md",
+      "exists": true
+    },
+    {
+      "path": "replay.sh",
+      "exists": true
+    },
+    {
+      "path": "conformance",
+      "exists": true
+    },
+    {
+      "path": "evidence/stage3",
+      "exists": true
+    },
+    {
+      "path": "docs/terminal-release-gate.md",
+      "exists": true
+    }
+  ],
+  "ready": true
+}

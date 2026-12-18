@@ -1,0 +1,7 @@
+{
+  "release": "0.1.0-rc2",
+  "status": "development_preview",
+  "artifacts": ["release/resurge-rc1-replay.zip","release/rc-final-report.md","release/security-review-checklist.md","release/third-party-replay-result.template.json"],
+  "verified": ["conformance","e2e","replay","package_integrity","hosted_ci_equivalent"],
+  "blocked": ["independent_replay","second_real_sdk","external_security_review","hosted_ci_evidence"]
+}

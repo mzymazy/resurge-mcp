@@ -1,0 +1,26 @@
+{
+  "sdk": "mcp",
+  "sdk_version": "1.29.0",
+  "transport": "streamable-http",
+  "results": [
+    {
+      "case": "discover",
+      "ok": true,
+      "tools": [
+        "echo",
+        "permission_probe"
+      ]
+    },
+    {
+      "case": "success",
+      "ok": true,
+      "content": "[TextContent(type='text', text='resurge', annotations=None, meta=None)]"
+    },
+    {
+      "case": "permission_failure",
+      "ok": false,
+      "is_error": true,
+      "content": "[TextContent(type='text', text='Error executing tool permission_probe: fixture permission denied', annotations=None, meta=None)]"
+    }
+  ]
+}

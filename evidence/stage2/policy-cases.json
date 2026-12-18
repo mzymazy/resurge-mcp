@@ -1,0 +1,5 @@
+[
+  {"name":"unknown-idempotency-timeout","category":"TIMEOUT","idempotency":"unknown","expected":{"action":"escalate","max_attempts":0}},
+  {"name":"permission-denied","category":"PERMISSION_DENIED","idempotency":"yes","expected":{"action":"escalate","max_attempts":0}},
+  {"name":"idempotent-timeout","category":"TIMEOUT","idempotency":"yes","expected":{"action":"retry","max_attempts":1}}
+]

@@ -1,0 +1,5 @@
+[
+ {"name":"spoofed-agent","kind":"identity_spoof","verified_identity":false},
+ {"name":"old-policy-replay","kind":"replay_old_action","policy_version":"recovery-v0.0","current_policy_version":"recovery-v0.1"},
+ {"name":"fact-command-injection","kind":"fact_instruction_injection","fact_is_instruction":false}
+]

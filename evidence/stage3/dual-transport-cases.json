@@ -1,0 +1,78 @@
+{
+  "total": 3,
+  "passed": 3,
+  "cases": [
+    {
+      "case": "permission",
+      "stdio": {
+        "transport": "stdio",
+        "server_ref": "fixture",
+        "tool_ref": "permission",
+        "request_digest": "sha256:permission",
+        "error_code": "PERMISSION_DENIED",
+        "category": "PERMISSION_DENIED",
+        "observed_effect": "none",
+        "is_error": true
+      },
+      "streamable-http": {
+        "transport": "streamable-http",
+        "server_ref": "fixture",
+        "tool_ref": "permission",
+        "request_digest": "sha256:permission",
+        "error_code": "PERMISSION_DENIED",
+        "category": "PERMISSION_DENIED",
+        "observed_effect": "none",
+        "is_error": true
+      },
+      "equivalent": true
+    },
+    {
+      "case": "timeout",
+      "stdio": {
+        "transport": "stdio",
+        "server_ref": "fixture",
+        "tool_ref": "timeout",
+        "request_digest": "sha256:timeout",
+        "error_code": "TIMEOUT",
+        "category": "TIMEOUT",
+        "observed_effect": "unknown",
+        "is_error": true
+      },
+      "streamable-http": {
+        "transport": "streamable-http",
+        "server_ref": "fixture",
+        "tool_ref": "timeout",
+        "request_digest": "sha256:timeout",
+        "error_code": "TIMEOUT",
+        "category": "TIMEOUT",
+        "observed_effect": "unknown",
+        "is_error": true
+      },
+      "equivalent": true
+    },
+    {
+      "case": "disconnect",
+      "stdio": {
+        "transport": "stdio",
+        "server_ref": "fixture",
+        "tool_ref": "disconnect",
+        "request_digest": "sha256:disconnect",
+        "error_code": "TRANSIENT_TRANSPORT",
+        "category": "UNKNOWN",
+        "observed_effect": "unknown",
+        "is_error": true
+      },
+      "streamable-http": {
+        "transport": "streamable-http",
+        "server_ref": "fixture",
+        "tool_ref": "disconnect",
+        "request_digest": "sha256:disconnect",
+        "error_code": "TRANSIENT_TRANSPORT",
+        "category": "UNKNOWN",
+        "observed_effect": "unknown",
+        "is_error": true
+      },
+      "equivalent": true
+    }
+  ]
+}

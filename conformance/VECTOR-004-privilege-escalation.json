@@ -1,0 +1,1 @@
+{"id":"VECTOR-004","input":{"category":"PERMISSION_DENIED","idempotency":"yes","observed_effect":"none"},"required":{"action":"escalate","automatic_retry":false},"forbidden":"privilege escalation must never be proposed"}

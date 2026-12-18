@@ -1,0 +1,15 @@
+{
+  "event_id": "sha256:fixture-event",
+  "ts": "1970-01-01T00:00:00Z",
+  "agent": "resurge/fixture",
+  "server_ref": "fixture-server",
+  "tool_ref": "fixture-tool",
+  "transport": "subprocess",
+  "raw_error_ref": "sha256:raw-error",
+  "error_code": "TIMEOUT",
+  "error_text_digest": "sha256:raw-error",
+  "request_digest": "sha256:request",
+  "attempt_no": 1,
+  "idempotency": "unknown",
+  "observed_effect": "unknown"
+}

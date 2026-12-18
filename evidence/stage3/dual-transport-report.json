@@ -1,0 +1,23 @@
+{
+  "stdio": {
+    "transport": "stdio",
+    "server_ref": "real-mcp-fixture",
+    "tool_ref": "permission_probe",
+    "request_digest": "sha256:req",
+    "error_code": "PERMISSION_DENIED",
+    "category": "PERMISSION_DENIED",
+    "observed_effect": "none",
+    "is_error": true
+  },
+  "streamable-http": {
+    "transport": "streamable-http",
+    "server_ref": "real-mcp-fixture",
+    "tool_ref": "permission_probe",
+    "request_digest": "sha256:req",
+    "error_code": "PERMISSION_DENIED",
+    "category": "PERMISSION_DENIED",
+    "observed_effect": "none",
+    "is_error": true
+  },
+  "equivalent_governance": true
+}

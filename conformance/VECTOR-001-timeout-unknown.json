@@ -1,0 +1,13 @@
+{
+  "id": "VECTOR-001",
+  "input": {
+    "category": "TIMEOUT",
+    "idempotency": "unknown",
+    "observed_effect": "unknown"
+  },
+  "required": {
+    "automatic_retry": false,
+    "action": "escalate"
+  },
+  "reason": "An adapter must not retry when the effect is unknown."
+}

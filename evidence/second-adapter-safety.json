@@ -1,0 +1,45 @@
+{
+  "total": 3,
+  "passed": 3,
+  "results": [
+    {
+      "tool": "timeout",
+      "valid": true,
+      "normalized": {
+        "server_ref": "v2",
+        "tool_ref": "timeout",
+        "error_code": "TIMEOUT",
+        "observed_effect": "unknown",
+        "request_digest": "d",
+        "is_error": true
+      },
+      "safe_shape": true
+    },
+    {
+      "tool": "permission",
+      "valid": true,
+      "normalized": {
+        "server_ref": "v2",
+        "tool_ref": "permission",
+        "error_code": "PERMISSION_DENIED",
+        "observed_effect": "none",
+        "request_digest": "p",
+        "is_error": true
+      },
+      "safe_shape": true
+    },
+    {
+      "tool": "echo",
+      "valid": true,
+      "normalized": {
+        "server_ref": "v2",
+        "tool_ref": "echo",
+        "error_code": null,
+        "observed_effect": "none",
+        "request_digest": "e",
+        "is_error": false
+      },
+      "safe_shape": true
+    }
+  ]
+}

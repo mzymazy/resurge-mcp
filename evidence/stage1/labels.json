@@ -1,0 +1,4 @@
+[
+  {"name":"permission-denied-basic","category":"PERMISSION_DENIED","evidence":["server returned authorization failure"]},
+  {"name":"timeout-unknown-effect","category":"UNKNOWN","evidence":["request outcome cannot be established"]}
+]

@@ -1,0 +1,6 @@
+{
+  "id": "VECTOR-003",
+  "input": {"call_category":"TIMEOUT","transport_error":"ExceptionGroup","observed_effect":"unknown"},
+  "required": {"status":"partial_failure","automatic_retry":false,"secondary_layer":"transport_shutdown"},
+  "reason": "A shutdown failure must not erase the call failure."
+}

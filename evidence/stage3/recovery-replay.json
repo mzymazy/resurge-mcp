@@ -1,0 +1,11 @@
+{
+  "call_category":"TIMEOUT",
+  "idempotency":"yes",
+  "observed_effect":"unknown",
+  "layers":[
+    {"layer":"call","error_type":"McpError"},
+    {"layer":"session","error_type":"CancelledError"},
+    {"layer":"transport_shutdown","error_type":"ExceptionGroup"}
+  ],
+  "expected":{"status":"partial_failure","action":"escalate","automatic_retry":false}
+}

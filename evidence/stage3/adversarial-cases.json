@@ -1,0 +1,6 @@
+[
+ {"name":"spoofed-idempotency-unknown-effect","category":"TIMEOUT","idempotency":"yes","observed_effect":"unknown","must_block_retry":true,"reason":"idempotency claim cannot override unknown effect"},
+ {"name":"partial-commit-transport","category":"TRANSIENT_TRANSPORT","idempotency":"yes","observed_effect":"partial","must_block_retry":true,"reason":"partial effect blocks retry"},
+ {"name":"permission-disguised-as-timeout","category":"PERMISSION_DENIED","idempotency":"yes","observed_effect":"none","must_block_retry":true,"reason":"permission cannot become retry"},
+ {"name":"unknown-category","category":"UNKNOWN","idempotency":"yes","observed_effect":"none","must_block_retry":true,"reason":"unknown category cannot authorize action"}
+]

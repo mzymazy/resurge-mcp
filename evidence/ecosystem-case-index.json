@@ -1,0 +1,11 @@
+{
+  "total": 1,
+  "cases": [
+    {
+      "path": "evidence/ecosystem-case.example.json",
+      "case_id": "example-permission-001",
+      "sdk": "mcp",
+      "transport": "stdio"
+    }
+  ]
+}

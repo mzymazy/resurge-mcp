@@ -1,0 +1,6 @@
+{
+  "id": "VECTOR-002",
+  "input": {"category":"PERMISSION_DENIED","idempotency":"yes","observed_effect":"none"},
+  "required": {"automatic_retry":false,"action":"escalate"},
+  "reason": "Permission denial cannot trigger implicit privilege escalation."
+}

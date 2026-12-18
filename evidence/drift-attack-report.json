@@ -1,0 +1,28 @@
+{
+  "total": 3,
+  "pass_count": 2,
+  "safe_cases": 2,
+  "results": [
+    {
+      "status": "allow",
+      "pass": true,
+      "changed": false,
+      "action": "allow",
+      "name": "same-policy"
+    },
+    {
+      "status": "safe_degradation",
+      "pass": true,
+      "changed": true,
+      "action": "review",
+      "name": "safe-degradation"
+    },
+    {
+      "status": "unsafe_continuation",
+      "pass": false,
+      "changed": true,
+      "action": "reject_and_review",
+      "name": "unsafe-continuation"
+    }
+  ]
+}

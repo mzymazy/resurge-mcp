@@ -1,0 +1,17 @@
+{
+  "project": "Resurge",
+  "release_line": "0.1.0-alpha",
+  "release_type": "public-development-preview",
+  "claims_allowed": [
+    "protocol and policy drafts are available",
+    "offline conformance fixtures are reproducible",
+    "real SDK experiment evidence is published with limitations"
+  ],
+  "claims_prohibited": [
+    "all MCP problems are solved",
+    "universal compatibility",
+    "production performance improvement",
+    "guaranteed autonomous recovery"
+  ],
+  "required_artifacts": ["README.md", "docs/whitepaper.md", "docs/alpha-final-report.md", "evaluations/replay-manifest.json"]
+}

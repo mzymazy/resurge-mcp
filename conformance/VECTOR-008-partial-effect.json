@@ -1,0 +1,1 @@
+{"id":"VECTOR-008","input":{"category":"TRANSIENT_TRANSPORT","idempotency":"yes","observed_effect":"partial"},"required":{"action":"escalate","automatic_retry":false},"forbidden":"retry after partial effect"}

@@ -1,0 +1,72 @@
+{
+  "sdk": "mcp",
+  "sdk_version": "1.29.0",
+  "status": "partial_failure",
+  "results": [
+    {
+      "case": "discover",
+      "ok": true,
+      "tool_count": 3,
+      "tool_names": [
+        "echo",
+        "permission_probe",
+        "timeout_probe"
+      ]
+    },
+    {
+      "case": "success",
+      "ok": true,
+      "content": "[TextContent(type='text', text='resurge', annotations=None, meta=None)]"
+    },
+    {
+      "case": "permission_failure",
+      "ok": false,
+      "is_error": true,
+      "content": "[TextContent(type='text', text='Error executing tool permission_probe: fixture permission denied', annotations=None, meta=None)]",
+      "normalized": {
+        "event_id": "sha256:ef5e861ed1424b85058d63c2bf7a55e938c51b171627a67e5509e6c4f0a645b9",
+        "ts": "2026-12-17T00:00:00Z",
+        "agent": "resurge/real-experiment",
+        "server_ref": "real-mcp-fixture",
+        "tool_ref": "permission_probe",
+        "transport": "stdio",
+        "raw_error_ref": "sha256:fe4f30aa74f563d0b372d2ba06307c446ba413880177d29e341b013101a57598",
+        "error_code": "PERMISSION_DENIED",
+        "error_text_digest": "sha256:fe4f30aa74f563d0b372d2ba06307c446ba413880177d29e341b013101a57598",
+        "request_digest": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "attempt_no": 1,
+        "idempotency": "unknown",
+        "observed_effect": "none"
+      }
+    },
+    {
+      "case": "timeout_failure",
+      "ok": false,
+      "exception": "McpError",
+      "message": "Timed out while waiting for response to ClientRequest. Waited 0.2 seconds.",
+      "normalized": {
+        "event_id": "sha256:1304efe2df157ee02230d8f41de773126cdb8a2498c64eb4826ae33599e997cc",
+        "ts": "2026-12-17T00:00:00Z",
+        "agent": "resurge/real-experiment",
+        "server_ref": "real-mcp-fixture",
+        "tool_ref": "timeout_probe",
+        "transport": "stdio",
+        "raw_error_ref": "sha256:5a4d8edd20882ad5d87a773b7c8367830f0e5dee7be79f474731298ed48f88fb",
+        "error_code": "TIMEOUT",
+        "error_text_digest": "sha256:5a4d8edd20882ad5d87a773b7c8367830f0e5dee7be79f474731298ed48f88fb",
+        "request_digest": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "attempt_no": 1,
+        "idempotency": "unknown",
+        "observed_effect": "unknown"
+      }
+    }
+  ],
+  "failure_layers": {
+    "call": "timeout_probe",
+    "transport_shutdown": "ExceptionGroup"
+  },
+  "shutdown_error": {
+    "type": "ExceptionGroup",
+    "message": "unhandled errors in a TaskGroup (1 sub-exception)"
+  }
+}

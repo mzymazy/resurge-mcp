@@ -1,0 +1,1 @@
+{"adapter":"resurge-independent-v2","cases":3,"normalized_fields":["server_ref","tool_ref","error_code","request_digest","idempotency","observed_effect"],"replayable":true,"claims_allowed":false}

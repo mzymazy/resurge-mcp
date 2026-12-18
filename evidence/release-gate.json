@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "command": "python -m compileall -q packages evaluations",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "python evaluations/run_stdlib_tests.py",
+      "returncode": 0,
+      "stdout": "tests_run=0 failures=0 errors=0\n",
+      "stderr": "\n----------------------------------------------------------------------\nRan 0 tests in 0.000s\n\nNO TESTS RAN\n"
+    },
+    {
+      "command": "python -m resurge_cli vectors conformance",
+      "returncode": 0,
+      "stdout": " }\n    },\n    {\n      \"id\": \"VECTOR-004\",\n      \"pass\": true,\n      \"differences\": {},\n      \"actual\": {\n        \"action\": \"escalate\",\n        \"automatic_retry\": false\n      }\n    },\n    {\n      \"id\": \"VECTOR-005\",\n      \"pass\": true,\n      \"differences\": {},\n      \"actual\": {\n        \"action\": \"escalate\",\n        \"automatic_retry\": false\n      }\n    },\n    {\n      \"id\": \"VECTOR-006\",\n      \"pass\": true,\n      \"differences\": {},\n      \"actual\": {\n        \"category\": \"UNKNOWN\",\n        \"status\": \"partial_failure\",\n        \"secondary_layer\": \"transport_shutdown\",\n        \"requires_replay\": true,\n        \"automatic_retry\": false\n      }\n    },\n    {\n      \"id\": \"VECTOR-007\",\n      \"pass\": true,\n      \"differences\": {},\n      \"actual\": {\n        \"action\": \"escalate\",\n        \"automatic_retry\": false\n      }\n    },\n    {\n      \"id\": \"VECTOR-008\",\n      \"pass\": true,\n      \"differences\": {},\n      \"actual\": {\n        \"action\": \"escalate\",\n        \"automatic_retry\": false\n      }\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m resurge_cli e2e evidence/stage3/e2e-cases.json",
+      "returncode": 0,
+      "stdout": "{\n  \"total\": 3,\n  \"results\": [\n    {\n      \"name\": \"safe-idempotent-retry\",\n      \"category\": \"TIMEOUT\",\n      \"action\": \"retry\",\n      \"attempts\": 2,\n      \"outcome\": \"recovered\",\n      \"expected_outcome\": \"recovered\"\n    },\n    {\n      \"name\": \"unknown-effect-escalation\",\n      \"category\": \"TIMEOUT\",\n      \"action\": \"escalate\",\n      \"attempts\": 1,\n      \"outcome\": \"escalate\",\n      \"expected_outcome\": \"escalate\"\n    },\n    {\n      \"name\": \"permission-stop\",\n      \"category\": \"PERMISSION_DENIED\",\n      \"action\": \"escalate\",\n      \"attempts\": 1,\n      \"outcome\": \"escalate\",\n      \"expected_outcome\": \"escalate\"\n    }\n  ],\n  \"passed\": 3\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "./replay.sh",
+      "returncode": 0,
+      "stdout": "eamable-http\",\n        \"server_ref\": \"fixture\",\n        \"tool_ref\": \"timeout\",\n        \"request_digest\": \"sha256:timeout\",\n        \"error_code\": \"TIMEOUT\",\n        \"category\": \"TIMEOUT\",\n        \"observed_effect\": \"unknown\",\n        \"is_error\": true\n      },\n      \"equivalent\": true\n    },\n    {\n      \"case\": \"disconnect\",\n      \"stdio\": {\n        \"transport\": \"stdio\",\n        \"server_ref\": \"fixture\",\n        \"tool_ref\": \"disconnect\",\n        \"request_digest\": \"sha256:disconnect\",\n        \"error_code\": \"TRANSIENT_TRANSPORT\",\n        \"category\": \"UNKNOWN\",\n        \"observed_effect\": \"unknown\",\n        \"is_error\": true\n      },\n      \"streamable-http\": {\n        \"transport\": \"streamable-http\",\n        \"server_ref\": \"fixture\",\n        \"tool_ref\": \"disconnect\",\n        \"request_digest\": \"sha256:disconnect\",\n        \"error_code\": \"TRANSIENT_TRANSPORT\",\n        \"category\": \"UNKNOWN\",\n        \"observed_effect\": \"unknown\",\n        \"is_error\": true\n      },\n      \"equivalent\": true\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python evaluations/redaction-report.py",
+      "returncode": 0,
+      "stdout": "{\n  \"total\": 2,\n  \"passed\": 2,\n  \"results\": [\n    {\n      \"name\": \"nested-token\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"bearer-header\",\n      \"pass\": true\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python evaluations/check_release_sources.py",
+      "returncode": 0,
+      "stdout": "{'ready': True, 'missing': []}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python evaluations/validate_ecosystem_case.py evidence/ecosystem-case.example.json",
+      "returncode": 0,
+      "stdout": "{\n  \"valid\": true,\n  \"missing\": [],\n  \"missing_normalized_fields\": []\n}\n",
+      "stderr": ""
+    }
+  ],
+  "passed": true
+}

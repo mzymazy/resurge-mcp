@@ -1,0 +1,52 @@
+name: Resurge Quality
+on:
+  push:
+  pull_request:
+jobs:
+  offline-quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile packages
+        run: python -m compileall -q packages evaluations
+        working-directory: .
+      - name: Validate fixture
+        run: PYTHONPATH=packages python -m resurge_cli check failure fixtures/valid/invalid-argument.json
+        working-directory: .
+      - name: Evaluate policy
+        run: PYTHONPATH=packages python -m resurge_cli policy evidence/stage2/policy-cases.json
+        working-directory: .
+      - name: Run end-to-end fixture
+        run: PYTHONPATH=packages python -m resurge_cli e2e evidence/stage3/e2e-cases.json
+        working-directory: .
+      - name: Replay evidence
+        run: PYTHONPATH=packages python -m resurge_cli replay evidence/sample-facts.jsonl
+        working-directory: .
+      - name: Run public conformance vectors
+        run: PYTHONPATH=packages python -m resurge_cli vectors conformance
+        working-directory: .
+      - name: Compare adapter governance fields
+        run: PYTHONPATH=packages python evaluations/cross-adapter-report.py
+        working-directory: .
+      - name: Run dual transport cases
+        run: PYTHONPATH=packages python evaluations/dual-transport-cases.py
+        working-directory: .
+      - name: Run adversarial safety report
+        run: PYTHONPATH=packages python evaluations/adversarial-report.py
+        working-directory: .
+      - name: Run policy drift report
+        run: PYTHONPATH=packages python evaluations/drift-attack-report.py
+        working-directory: .
+      - name: Check real SDK evidence shape
+        run: python - <<'PY'
+          import json
+          p='evidence/stage3/real-mcp-sdk-1.29.0.json'
+          d=json.load(open(p))
+          assert d['status'] in {'complete','partial_failure'}
+          assert any(x['case']=='discover' for x in d['results'])
+          assert any(x['case']=='timeout_failure' for x in d['results'])
+          print('real SDK evidence shape: PASS')
+        working-directory: .

@@ -1,0 +1,25 @@
+{
+  "mature_for_pre_ecosystem_validation": true,
+  "checks": [
+    {
+      "command": "python -m compileall -q packages evaluations release",
+      "returncode": 0
+    },
+    {
+      "command": "PYTHONPATH=packages python -m resurge_cli vectors conformance",
+      "returncode": 0
+    },
+    {
+      "command": "PYTHONPATH=packages python -m resurge_cli e2e evidence/stage3/e2e-cases.json",
+      "returncode": 0
+    },
+    {
+      "command": "./replay.sh",
+      "returncode": 0
+    },
+    {
+      "command": "python evaluations/ecosystem_readiness.py",
+      "returncode": 0
+    }
+  ]
+}

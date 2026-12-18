@@ -1,0 +1,19 @@
+{
+  "adapter_name": "",
+  "sdk_name": "",
+  "sdk_version": "",
+  "runtime": "",
+  "transport": "",
+  "commit": "",
+  "cases": {
+    "discover": {"status":"not_run"},
+    "success": {"status":"not_run"},
+    "permission_failure": {"status":"not_run"},
+    "timeout": {"status":"not_run"},
+    "transport_failure": {"status":"not_run"}
+  },
+  "normalized_governance_fields": ["server_ref","tool_ref","error_code","request_digest","idempotency","observed_effect"],
+  "replay_command": "",
+  "limitations": [],
+  "claims_allowed": false
+}

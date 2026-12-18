@@ -1,0 +1,10 @@
+{
+  "reviewer":"example-clean-run",
+  "environment":{"os":"Linux","python":"3.12.16","commit":"3d2556a"},
+  "commands":["./replay.sh","python evaluations/release_gate.py"],
+  "results":{"replay":"PASS","release_gate":"PASS","vectors":"8/8","package_integrity":"PASS"},
+  "differences":[],
+  "independent":false,
+  "signed_off":false,
+  "note":"Example format only; not an external review result."
+}

@@ -1,0 +1,2 @@
+{"layer":"call","category":"TIMEOUT","observed_effect":"unknown","tool_ref":"timeout_probe","ts":"2026-12-17T00:00:00Z"}
+{"layer":"transport_shutdown","error_type":"ExceptionGroup","tool_ref":"timeout_probe","ts":"2026-12-17T00:00:00Z"}

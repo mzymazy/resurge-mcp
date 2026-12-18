@@ -1,0 +1,1 @@
+{"id":"VECTOR-006","input":{"call_category":"PERMISSION_DENIED","transport_error":"ExceptionGroup","observed_effect":"none"},"required":{"status":"partial_failure","secondary_layer":"transport_shutdown","automatic_retry":false},"forbidden":"transport error must not overwrite call category"}

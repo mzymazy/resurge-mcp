@@ -1,0 +1,26 @@
+{
+  "sdk": "mcp",
+  "sdk_version": "1.29.0",
+  "transport": "streamable-http",
+  "status": "partial_failure",
+  "results": [
+    {
+      "case": "timeout",
+      "ok": false,
+      "exception": "McpError",
+      "message": "Timed out while waiting for response to ClientRequest. Waited 0.2 seconds."
+    },
+    {
+      "case": "permission",
+      "ok": false,
+      "exception": "CancelledError",
+      "message": "Cancelled via cancel scope 7f9a443dd590"
+    },
+    {
+      "case": "transport_lifecycle",
+      "ok": false,
+      "exception": "ExceptionGroup",
+      "message": "unhandled errors in a TaskGroup (1 sub-exception)"
+    }
+  ]
+}

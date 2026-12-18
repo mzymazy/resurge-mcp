@@ -1,0 +1,17 @@
+{
+  "candidates": [
+    {
+      "package": "mcp",
+      "installed": true
+    },
+    {
+      "package": "fastmcp",
+      "installed": false
+    },
+    {
+      "package": "modelcontextprotocol",
+      "installed": false
+    }
+  ],
+  "decision": "use-independent-v2-until-separately-maintained-sdk-is available"
+}

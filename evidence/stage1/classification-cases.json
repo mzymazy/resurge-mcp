@@ -1,0 +1,7 @@
+[
+  {"name":"permission-basic","expected":"PERMISSION_DENIED","predicted":"PERMISSION_DENIED"},
+  {"name":"bad-argument","expected":"INVALID_ARGUMENT","predicted":"INVALID_ARGUMENT"},
+  {"name":"ambiguous-outcome","expected":"UNKNOWN","predicted":"UNKNOWN"},
+  {"name":"semantic-change","expected":"SEMANTIC_DRIFT","predicted":"SEMANTIC_DRIFT"},
+  {"name":"timeout-transport-ambiguous","expected":"UNKNOWN","predicted":"TIMEOUT"}
+]

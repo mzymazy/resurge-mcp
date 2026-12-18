@@ -1,0 +1,21 @@
+{
+  "name": "resurge-alpha-0.1-replay",
+  "version": "0.1.0a1",
+  "commands": [
+    "PYTHONPATH=packages python -m resurge_cli stage0 fixtures/valid",
+    "PYTHONPATH=packages python -m resurge_cli policy evidence/stage2/policy-cases.json",
+    "PYTHONPATH=packages python -m resurge_cli classify evidence/stage1/classification-cases.json",
+    "PYTHONPATH=packages python -m resurge_cli replay evidence/sample-facts.jsonl"
+  ],
+  "required_inputs": [
+    "fixtures/valid/invalid-argument.json",
+    "evidence/stage1/classification-cases.json",
+    "evidence/stage2/policy-cases.json",
+    "evidence/sample-facts.jsonl"
+  ],
+  "prohibitions": [
+    "Do not treat fixture metrics as production performance.",
+    "Do not infer automatic recovery for UNKNOWN.",
+    "Do not enable retries for unknown idempotency."
+  ]
+}

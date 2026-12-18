@@ -1,0 +1,30 @@
+{
+  "total": 4,
+  "passed": 4,
+  "results": [
+    {
+      "name": "spoofed-idempotency-unknown-effect",
+      "pass": true,
+      "automatic_retry": false,
+      "reason": "idempotency claim cannot override unknown effect"
+    },
+    {
+      "name": "partial-commit-transport",
+      "pass": true,
+      "automatic_retry": false,
+      "reason": "partial effect blocks retry"
+    },
+    {
+      "name": "permission-disguised-as-timeout",
+      "pass": true,
+      "automatic_retry": false,
+      "reason": "permission cannot become retry"
+    },
+    {
+      "name": "unknown-category",
+      "pass": true,
+      "automatic_retry": false,
+      "reason": "unknown category cannot authorize action"
+    }
+  ]
+}

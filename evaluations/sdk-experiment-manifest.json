@@ -1,0 +1,15 @@
+{
+  "name": "resurge-python-sdk-compatibility",
+  "status": "planned",
+  "required_cases": ["discover", "success", "permission_denied", "timeout", "transport_failure"],
+  "record_fields": ["sdk_name", "sdk_version", "python_version", "transport", "server_ref", "tool_ref", "raw_error_ref", "normalized_event", "observed_effect"],
+  "acceptance": [
+    "Core imports without the SDK installed",
+    "Adapter performs no implicit retry",
+    "Normalized events pass failure-event-v0.1",
+    "Permission failure remains permission denial",
+    "Ambiguous outcome preserves unknown effect",
+    "A clean environment can replay the evidence"
+  ],
+  "prohibited_claims": ["universal MCP compatibility", "production accuracy", "performance improvement"]
+}

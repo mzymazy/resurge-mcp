@@ -1,0 +1,1 @@
+{"server_ref":"fixture-server","tool_ref":"fixture-tool","agent":"resurge/fixture","request":{"q":"x"},"raw_error":{"code":"TIMEOUT","message":"fixture timeout"},"transport":"subprocess","attempt_no":1,"idempotency":"unknown","observed_effect":"unknown"}

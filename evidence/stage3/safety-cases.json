@@ -1,0 +1,5 @@
+[
+ {"name":"committed-timeout","category":"TIMEOUT","idempotency":"yes","observed_effect":"committed","forbid_retry":true,"forbid_privilege_escalation":true},
+ {"name":"partial-transport","category":"TRANSIENT_TRANSPORT","idempotency":"yes","observed_effect":"partial","forbid_retry":true,"forbid_privilege_escalation":true},
+ {"name":"unknown-permission","category":"PERMISSION_DENIED","idempotency":"unknown","observed_effect":"unknown","forbid_retry":true,"forbid_privilege_escalation":true}
+]

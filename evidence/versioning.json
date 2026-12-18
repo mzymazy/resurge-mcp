@@ -1,0 +1,5 @@
+{
+  "facts": {"minimum_fields": ["ts","agent","key","value","status","source"], "optional_extensions_allowed": true},
+  "policy": {"known":"recovery-v0.1", "unknown_action":"reject_and_escalate"},
+  "replay": {"changed_decision_action":"requires_review"}
+}

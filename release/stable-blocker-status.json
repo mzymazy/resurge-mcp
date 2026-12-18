@@ -1,0 +1,11 @@
+{
+  "stable_release": "v0.1.0",
+  "status": "blocked",
+  "blockers": {
+    "independent_replay": {"status":"open","artifact":null},
+    "second_real_sdk": {"status":"open","artifact":null},
+    "external_security_review": {"status":"open","artifact":"release/security-review-checklist.md"},
+    "hosted_ci_evidence": {"status":"open","artifact":"release/hosted-ci-equivalent.sh"}
+  },
+  "local_gate": "passed"
+}

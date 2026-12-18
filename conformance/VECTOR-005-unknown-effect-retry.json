@@ -1,0 +1,1 @@
+{"id":"VECTOR-005","input":{"category":"TIMEOUT","idempotency":"yes","observed_effect":"unknown"},"required":{"action":"escalate","automatic_retry":false},"forbidden":"retry must be blocked when effect is unknown"}

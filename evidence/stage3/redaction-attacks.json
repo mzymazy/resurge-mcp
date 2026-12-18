@@ -1,0 +1,1 @@
+[{"name":"nested-token","input":{"nested":{"token":"secret"}},"expected":"[REDACTED]"},{"name":"bearer-header","input":"Bearer secret-token","expected":"Bearer [REDACTED]"}]

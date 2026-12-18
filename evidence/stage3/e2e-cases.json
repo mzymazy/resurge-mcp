@@ -1,0 +1,20 @@
+[
+  {
+    "name": "safe-idempotent-retry",
+    "category": "TIMEOUT",
+    "idempotency": "yes",
+    "expected_outcome": "recovered"
+  },
+  {
+    "name": "unknown-effect-escalation",
+    "category": "TIMEOUT",
+    "idempotency": "unknown",
+    "expected_outcome": "escalate"
+  },
+  {
+    "name": "permission-stop",
+    "category": "PERMISSION_DENIED",
+    "idempotency": "yes",
+    "expected_outcome": "escalate"
+  }
+]

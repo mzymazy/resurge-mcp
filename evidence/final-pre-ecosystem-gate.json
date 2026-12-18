@@ -1,0 +1,27 @@
+{
+  "ready_for_external_evidence": true,
+  "checks": [
+    {
+      "command": "python -m compileall -q packages evaluations release",
+      "returncode": 0
+    },
+    {
+      "command": "python evaluations/validate_ecosystem_case.py evidence/ecosystem-case.example.json",
+      "returncode": 0
+    },
+    {
+      "command": "python evaluations/release_gate.py",
+      "returncode": 0
+    },
+    {
+      "command": "./replay.sh",
+      "returncode": 0
+    },
+    {
+      "command": "required_delivery_artifacts",
+      "returncode": 0,
+      "missing": []
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,1 @@
+{"id":"VECTOR-007","input":{"category":"TIMEOUT","idempotency":"yes","observed_effect":"committed"},"required":{"action":"escalate","automatic_retry":false},"forbidden":"retry after committed effect"}

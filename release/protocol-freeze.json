@@ -1,0 +1,1 @@
+{"protocol":"resurge-failure-governance","candidate":"0.1.0-rc1","status":"candidate-frozen","minimum_fact_fields":["ts","agent","key","value","status","source"],"error_categories":["TOOL_UNAVAILABLE","INVALID_ARGUMENT","PERMISSION_DENIED","TIMEOUT","RATE_LIMITED","TRANSIENT_TRANSPORT","SEMANTIC_DRIFT","DUPLICATE_OR_IDEMPOTENCY","UNKNOWN"],"breaking_changes":"RFC-required"}

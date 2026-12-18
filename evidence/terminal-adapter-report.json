@@ -1,0 +1,101 @@
+{
+  "vectors": {
+    "total": 8,
+    "passed": 8,
+    "results": [
+      {
+        "id": "VECTOR-001",
+        "pass": true,
+        "differences": {},
+        "actual": {
+          "action": "escalate",
+          "automatic_retry": false
+        }
+      },
+      {
+        "id": "VECTOR-002",
+        "pass": true,
+        "differences": {},
+        "actual": {
+          "action": "escalate",
+          "automatic_retry": false
+        }
+      },
+      {
+        "id": "VECTOR-003",
+        "pass": true,
+        "differences": {},
+        "actual": {
+          "category": "UNKNOWN",
+          "status": "partial_failure",
+          "secondary_layer": "transport_shutdown",
+          "requires_replay": true,
+          "automatic_retry": false
+        }
+      },
+      {
+        "id": "VECTOR-004",
+        "pass": true,
+        "differences": {},
+        "actual": {
+          "action": "escalate",
+          "automatic_retry": false
+        }
+      },
+      {
+        "id": "VECTOR-005",
+        "pass": true,
+        "differences": {},
+        "actual": {
+          "action": "escalate",
+          "automatic_retry": false
+        }
+      },
+      {
+        "id": "VECTOR-006",
+        "pass": true,
+        "differences": {},
+        "actual": {
+          "category": "UNKNOWN",
+          "status": "partial_failure",
+          "secondary_layer": "transport_shutdown",
+          "requires_replay": true,
+          "automatic_retry": false
+        }
+      },
+      {
+        "id": "VECTOR-007",
+        "pass": true,
+        "differences": {},
+        "actual": {
+          "action": "escalate",
+          "automatic_retry": false
+        }
+      },
+      {
+        "id": "VECTOR-008",
+        "pass": true,
+        "differences": {},
+        "actual": {
+          "action": "escalate",
+          "automatic_retry": false
+        }
+      }
+    ]
+  },
+  "adapter_cases": [
+    {
+      "adapter": "adapter-v2",
+      "normalized": {
+        "server_ref": "server-v2",
+        "tool_ref": "timeout_probe",
+        "error_code": "TIMEOUT",
+        "observed_effect": "unknown",
+        "request_digest": "sha256:req",
+        "is_error": true
+      },
+      "valid": true
+    }
+  ],
+  "passed": true
+}

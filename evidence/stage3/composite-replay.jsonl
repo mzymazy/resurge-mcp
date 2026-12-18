@@ -1,0 +1,1 @@
+{"event_id":"composite-001","call_layer":{"category":"TIMEOUT","status":"call_failure"},"transport_layer":{"error_type":"ExceptionGroup","status":"shutdown_failure"},"observed_effect":"unknown","policy_output":{"action":"query_or_escalate","automatic_retry":false},"replay_version":"replay-v0.1"}

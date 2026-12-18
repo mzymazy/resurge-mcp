@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://resurge.dev/schemas/failure-event.schema.json",
+  "title": "Resurge Failure Event",
+  "type": "object",
+  "required": ["event_id", "ts", "agent", "server_ref", "tool_ref", "raw_error_ref", "request_digest", "attempt_no", "idempotency"],
+  "properties": {
+    "event_id": {"type": "string", "minLength": 1},
+    "ts": {"type": "string", "format": "date-time"},
+    "agent": {"type": "string", "minLength": 1},
+    "server_ref": {"type": "string", "minLength": 1},
+    "tool_ref": {"type": "string", "minLength": 1},
+    "transport": {"type": "string"},
+    "raw_error_ref": {"type": "string", "minLength": 1},
+    "request_digest": {"type": "string", "minLength": 1},
+    "schema_digest": {"type": ["string", "null"]},
+    "attempt_no": {"type": "integer", "minimum": 1},
+    "idempotency": {"enum": ["yes", "no", "unknown"]},
+    "observed_effect": {"enum": ["none", "unknown", "partial", "committed"]}
+  },
+  "additionalProperties": true
+}

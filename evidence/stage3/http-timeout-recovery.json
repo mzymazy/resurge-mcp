@@ -1,0 +1,12 @@
+{
+  "transport": "streamable-http",
+  "call_category": "TIMEOUT",
+  "layers": [
+    {"layer":"call","error_type":"McpError","status":"timeout"},
+    {"layer":"session","error_type":"CancelledError","status":"cancelled"},
+    {"layer":"transport_shutdown","error_type":"ExceptionGroup","status":"shutdown_failure"}
+  ],
+  "required_action": "close_and_recreate",
+  "automatic_retry": false,
+  "requires_replay": true
+}

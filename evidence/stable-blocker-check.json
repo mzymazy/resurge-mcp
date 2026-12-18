@@ -1,0 +1,10 @@
+{
+  "stable_ready": false,
+  "open_items": [
+    "independent_replay",
+    "second_real_sdk",
+    "external_security_review",
+    "hosted_ci_evidence"
+  ],
+  "local_gate": "passed"
+}

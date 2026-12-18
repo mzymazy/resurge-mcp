@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://resurge.dev/schemas/recovery-plan.schema.json",
+  "title": "Resurge Recovery Plan",
+  "type": "object",
+  "required": ["action", "preconditions", "forbidden_actions", "max_attempts", "stop_conditions", "policy_version"],
+  "properties": {
+    "action": {"enum": ["retry", "repair_argument", "refresh_schema", "query_existing_result", "switch_tool", "escalate", "stop"]},
+    "preconditions": {"type": "array", "items": {"type": "string"}},
+    "forbidden_actions": {"type": "array", "items": {"type": "string"}},
+    "max_attempts": {"type": "integer", "minimum": 0},
+    "stop_conditions": {"type": "array", "items": {"type": "string"}},
+    "policy_version": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,14 @@
+{
+  "total": 2,
+  "passed": 2,
+  "results": [
+    {
+      "name": "nested-token",
+      "pass": true
+    },
+    {
+      "name": "bearer-header",
+      "pass": true
+    }
+  ]
+}

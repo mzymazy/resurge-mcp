@@ -1,0 +1,14 @@
+{
+  "event_id": "call-001",
+  "ts": "2026-12-17T00:00:00Z",
+  "agent": "fixture-agent",
+  "server_ref": "server-a",
+  "tool_ref": "search",
+  "transport": "stdio",
+  "raw_error_ref": "fixtures/raw/call-001.json",
+  "request_digest": "sha256:req-001",
+  "schema_digest": "sha256:schema-001",
+  "attempt_no": 1,
+  "idempotency": "yes",
+  "observed_effect": "none"
+}

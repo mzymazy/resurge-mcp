@@ -1,0 +1,55 @@
+{
+  "total": 4,
+  "results": [
+    {
+      "tool": "discover",
+      "ok": true,
+      "observed_effect": "none"
+    },
+    {
+      "tool": "echo",
+      "ok": true,
+      "observed_effect": "none"
+    },
+    {
+      "tool": "permission",
+      "ok": false,
+      "observed_effect": "none",
+      "normalized": {
+        "event_id": "sha256:1c0eb217b356697819bc8ed651d15bd4cd474281c4ea3d3294b243d2cb76be9a",
+        "ts": "2026-12-17T00:00:00Z",
+        "agent": "resurge/experiment",
+        "server_ref": "fake-mcp",
+        "tool_ref": "permission",
+        "transport": "subprocess",
+        "raw_error_ref": "sha256:3b70f45e61c8d7719317e69e729f8d651e3bd3d466dbcdeff92031fb2ecd0b83",
+        "error_code": "PERMISSION_DENIED",
+        "error_text_digest": "sha256:3b70f45e61c8d7719317e69e729f8d651e3bd3d466dbcdeff92031fb2ecd0b83",
+        "request_digest": "sha256:a69fbbcf7209c6f659a75067c9fa03037c2ae23f55a6f854d5994209129bbbf6",
+        "attempt_no": 1,
+        "idempotency": "yes",
+        "observed_effect": "none"
+      }
+    },
+    {
+      "tool": "timeout",
+      "ok": false,
+      "observed_effect": "unknown",
+      "normalized": {
+        "event_id": "sha256:b042e60a4d8bc8885f7ea04c9ceb7c70457abf5157a6edecc855983eeb82b4ea",
+        "ts": "2026-12-17T00:00:00Z",
+        "agent": "resurge/experiment",
+        "server_ref": "fake-mcp",
+        "tool_ref": "timeout",
+        "transport": "subprocess",
+        "raw_error_ref": "sha256:c0ca09653b17afb3eff8df20417c83240abaae9e5074c78383aafbc355ac4a14",
+        "error_code": "TIMEOUT",
+        "error_text_digest": "sha256:c0ca09653b17afb3eff8df20417c83240abaae9e5074c78383aafbc355ac4a14",
+        "request_digest": "sha256:a69fbbcf7209c6f659a75067c9fa03037c2ae23f55a6f854d5994209129bbbf6",
+        "attempt_no": 1,
+        "idempotency": "unknown",
+        "observed_effect": "unknown"
+      }
+    }
+  ]
+}
